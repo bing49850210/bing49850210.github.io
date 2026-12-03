@@ -1,0 +1,23 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="white" tvg-name="白场100%" group-title="TV验收测试",白场100%（坏点/亮度均匀性）
+https://cfg.tinashomes.top/test/white.mp4
+#EXTINF:-1 tvg-id="white50" tvg-name="白场50%" group-title="TV验收测试",白场50%（灰阶/暗部细节）
+https://cfg.tinashomes.top/test/white50.mp4
+#EXTINF:-1 tvg-id="black" tvg-name="黑场" group-title="TV验收测试",黑场（坏点/漏光）
+https://cfg.tinashomes.top/test/black.mp4
+#EXTINF:-1 tvg-id="gray" tvg-name="中灰" group-title="TV验收测试",中灰（均匀性/背光）
+https://cfg.tinashomes.top/test/gray.mp4
+#EXTINF:-1 tvg-id="red" tvg-name="纯红" group-title="TV验收测试",纯红（坏点）
+https://cfg.tinashomes.top/test/red.mp4
+#EXTINF:-1 tvg-id="green" tvg-name="纯绿" group-title="TV验收测试",纯绿（坏点）
+https://cfg.tinashomes.top/test/green.mp4
+#EXTINF:-1 tvg-id="blue" tvg-name="纯蓝" group-title="TV验收测试",纯蓝（坏点）
+https://cfg.tinashomes.top/test/blue.mp4
+#EXTINF:-1 tvg-id="yellow" tvg-name="纯黄" group-title="TV验收测试",纯黄
+https://cfg.tinashomes.top/test/yellow.mp4
+#EXTINF:-1 tvg-id="cyan" tvg-name="纯青" group-title="TV验收测试",纯青
+https://cfg.tinashomes.top/test/cyan.mp4
+#EXTINF:-1 tvg-id="magenta" tvg-name="纯品红" group-title="TV验收测试",纯品红
+https://cfg.tinashomes.top/test/magenta.mp4
+#EXTINF:-1 tvg-id="gradient" tvg-name="灰阶渐变" group-title="TV验收测试",灰阶渐变（过渡平滑/色带）
+https://cfg.tinashomes.top/test/gradient.mp4
