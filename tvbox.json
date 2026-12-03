@@ -1,5 +1,5 @@
 {
-  "spider": "https://cfg-b.tinashomes.top/jar/spider-6328c0ab2d9732a0bb721e3d542977174594e592f224ca0c7523b1f1aa9143fb.jar",
+  "spider": "https://cfg.tinashomes.top/jar/spider-6328c0ab2d9732a0bb721e3d542977174594e592f224ca0c7523b1f1aa9143fb.jar",
   "wallpaper": "https://picsum.photos/1920/1080/?blur=2",
   "sites": [
     {
@@ -805,7 +805,7 @@
     {
       "name": "TV验收测试",
       "type": 0,
-      "url": "https://cfg-b.tinashomes.top/test.m3u",
+      "url": "https://cfg.tinashomes.top/test.m3u",
       "playerType": 1,
       "group": "redirect"
     }
