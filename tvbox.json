@@ -772,6 +772,102 @@
       "timeout": 10000,
       "retry": 2,
       "ext": ""
+    },
+    {
+      "key": "jinying_hd",
+      "name": "金鹰高清",
+      "type": 1,
+      "api": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "hongniu_hd",
+      "name": "红牛高清",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "modu_hd",
+      "name": "魔都高清",
+      "type": 1,
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "zy360_hd",
+      "name": "360高清",
+      "type": 1,
+      "api": "https://360zyzz.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "ikun_hd",
+      "name": "爱坤高清",
+      "type": 1,
+      "api": "https://ikunzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "ruyi_hd",
+      "name": "如意高清",
+      "type": 1,
+      "api": "https://cj.rycjapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "iqiyi_hd",
+      "name": "爱奇艺高清",
+      "type": 1,
+      "api": "https://iqiyizyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "wogg_4k",
+      "name": "玩偶哥哥 4K",
+      "type": "pan_html",
+      "api": "http://edgeong.wogg.333232.xyz",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "huajuan_4k",
+      "name": "花卷 4K 网盘",
+      "type": "pan_html",
+      "api": "https://www.huanjuanwp.shop",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "labi_4k",
+      "name": "蜡笔 4K 网盘",
+      "type": "pan_html",
+      "api": "https://www.mmpanpan.site",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "huban_4k",
+      "name": "虎斑 4K 网盘",
+      "type": "pan_html",
+      "api": "http://103.40.14.172:16968",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
+      "key": "kuaiying_4k",
+      "name": "快映 4K 网盘",
+      "type": "pan_html",
+      "api": "http://103.205.254.65:15153",
+      "searchable": 1,
+      "quickSearch": 1
     }
   ],
   "lives": [
